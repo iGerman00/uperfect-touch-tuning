@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="32d7", ATTRS{idProduct}=="0010", RUN+="/usr/local/bin/acdc-turbo.py"
